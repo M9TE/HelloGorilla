@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "Hello Neighbor: Gorilla Tag",
-  "short_name": "HN Gorilla",
+  "name": "Hello Gorilla",
+  "short_name": "Hello Gorilla",
   "description": "Sneak into the Neighbor's house as a gorilla, alone or with friends.",
   "start_url": "./index.html?app=1",
   "scope": "./",
